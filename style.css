@@ -1,0 +1,136 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050914;
+    color: white;
+    min-height: 100vh;
+}
+
+/* ENCABEZADO */
+header {
+    text-align: center;
+    padding: 35px 20px;
+    background: #0b1428;
+    border-bottom: 2px solid #087cff;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #168cff;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a8b8d4;
+    font-size: 15px;
+}
+
+/* CONTENIDO */
+main {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* BUSCADOR */
+.busqueda {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.busqueda input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #168cff;
+    border-radius: 10px;
+    background: #111d33;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.busqueda button {
+    padding: 15px 25px;
+    background: #087cff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.busqueda button:hover {
+    background: #005dcc;
+}
+
+/* TARJETA DEL CLIMA */
+.clima {
+    background: linear-gradient(145deg, #111f3a, #080f20);
+    border: 1px solid #087cff;
+    border-radius: 20px;
+    padding: 35px 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0, 124, 255, 0.15);
+}
+
+.clima h2 {
+    color: #b9d8ff;
+    font-size: 24px;
+}
+
+#temperatura {
+    font-size: 75px;
+    font-weight: bold;
+    color: #168cff;
+    margin: 20px 0;
+}
+
+#descripcion {
+    color: #b8c7df;
+    font-size: 18px;
+}
+
+/* DATOS ADICIONALES */
+.datos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.datos div {
+    background: #142644;
+    padding: 20px;
+    border-radius: 15px;
+    min-width: 130px;
+}
+
+.datos span {
+    font-size: 28px;
+}
+
+.datos p {
+    color: #a8b8d4;
+    margin: 10px 0;
+}
+
+.datos strong {
+    color: #168cff;
+    font-size: 20px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #71839f;
+    font-size: 13px;
+}

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClimaWhite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌤️ ClimaWhite</h1>
+        <p>El clima en tus manos</p>
+    </header>
+
+    <main>
+        <section class="busqueda">
+            <input type="text" id="ciudad"
+                placeholder="Escribí una ciudad...">
+            <button id="buscar">Buscar</button>
+        </section>
+
+        <section class="clima">
+            <h2 id="nombre-ciudad">Bienvenido a ClimaWhite</h2>
+            <div id="temperatura">--°C</div>
+            <p id="descripcion">Buscá una ciudad para conocer su clima</p>
+
+            <div class="datos">
+                <div>
+                    <span>💧</span>
+                    <p>Humedad</p>
+                    <strong id="humedad">--%</strong>
+                </div>
+
+                <div>
+                    <span>💨</span>
+                    <p>Viento</p>
+                    <strong id="viento">-- km/h</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ClimaWhite | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
